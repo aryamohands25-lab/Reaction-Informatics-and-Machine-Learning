@@ -1,0 +1,7 @@
+metric,value
+Original records,50016
+Records after basic cleaning,49957
+Valid reactions,49957
+Invalid reactions,0
+Selected sample size,1000
+Number of reaction classes,10

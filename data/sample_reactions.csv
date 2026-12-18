@@ -1,0 +1,21 @@
+reactant_smiles,product_smiles,template_label,description
+CCBr,CCO,substitution,C-Br replaced by C-O
+CCCl,CCN,substitution,C-Cl replaced by C-N
+CCBr,CCS,substitution,C-Br replaced by C-S
+CC(=O)Cl,CC(=O)O,acyl_substitution,Acid chloride to acid
+CC(=O)Cl,CC(=O)N,acyl_substitution,Acid chloride to amide
+CC(=O)Cl,CC(=O)OC,acyl_substitution,Acid chloride to ester
+C=CC,CCC,hydrogenation,Alkene reduction
+C=CCO,CCCO,hydrogenation,Alkene reduction
+CC=O,CCO,carbonyl_reduction,Aldehyde reduction
+CCC=O,CCCO,carbonyl_reduction,Aldehyde reduction
+CC(=O)C,CC(O)C,carbonyl_reduction,Ketone reduction
+CC(=O)CC,CC(O)CC,carbonyl_reduction,Ketone reduction
+CBr,CO,substitution,Halide substitution
+CCl,CN,substitution,Halide substitution
+CC(=O)O,CC(=O)OC,esterification,Acid to ester
+CCC(=O)O,CCC(=O)OC,esterification,Acid to ester
+CCO,CC=O,oxidation,Alcohol oxidation
+CCCO,CCC=O,oxidation,Alcohol oxidation
+CC(C)O,CC(C)=O,oxidation,Alcohol oxidation
+CCN,CC=O,other,Illustrative transformation

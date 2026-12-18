@@ -1,0 +1,2 @@
+total_input_reactions,valid_fingerprints,fingerprint_size_per_side,combined_fingerprint_size,number_of_clusters,silhouette_score
+1000,1000,2048,4096,8,-0.008296601816112343

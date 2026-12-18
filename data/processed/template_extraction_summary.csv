@@ -1,0 +1,2 @@
+total_reactions,successfully_parsed,reactions_with_bond_changes,reactions_without_bond_changes,templates_extracted,extraction_errors,extraction_percentage
+100,100,75,25,75,0,75.0

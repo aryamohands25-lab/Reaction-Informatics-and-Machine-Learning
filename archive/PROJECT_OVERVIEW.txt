@@ -1,0 +1,26 @@
+PROJECT: Simple Reaction Informatics
+
+Aim:
+Explore how machine learning can organize chemical reactions and help prioritize
+reaction conditions, using a small beginner-friendly example.
+
+Tools:
+Python, RDKit, pandas, scikit-learn, Gaussian Process Regression.
+
+Workflow:
+1. Read reaction SMILES from a CSV file.
+2. Generate Morgan fingerprints with RDKit.
+3. Cluster reactions using K-means.
+4. Compare a simple template-category model with a fingerprint model.
+5. Fit a Gaussian Process to example Sonogashira condition/yield data.
+6. Rank candidate conditions using predicted yield and model uncertainty.
+
+Deliverable:
+A runnable Python script that prints cluster summaries, model accuracies, and
+the top-ranked candidate reaction conditions.
+
+Limitations:
+The included data are illustrative toy data, not USPTO-50k or experimentally
+validated Sonogashira results. Template categories are supplied in the CSV;
+automatic atom-mapped reaction-template extraction is intentionally outside
+this simplified project scope.

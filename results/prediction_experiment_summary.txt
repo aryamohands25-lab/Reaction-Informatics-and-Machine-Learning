@@ -1,0 +1,35 @@
+
+REACTION CLASSIFICATION EXPERIMENT COMPARISON
+
+Dataset:
+USPTO-50K stratified sample of 1,000 reactions.
+
+Training and testing:
+800 training reactions and 200 testing reactions.
+Random state: 42.
+
+Experiment 1: Full reaction fingerprints
+Features: Reactant and product Morgan fingerprints.
+Fingerprint dimensions: 4096.
+This is a retrospective classification experiment.
+
+Experiment 2: Reactant-only fingerprints
+Features: Reactant Morgan fingerprints only.
+Fingerprint dimensions: 2048.
+This is a more realistic prospective reaction-class
+classification setup because product information is not used.
+
+Important findings:
+- Full reaction fingerprints contain information from products.
+- Reactant-only classification is a more realistic prediction task.
+- Model performance varies depending on the evaluation metric.
+- The dataset is imbalanced across reaction classes.
+- Rare classes have very few test examples.
+
+Limitations:
+- Only 1,000 reactions were used for these experiments.
+- Results use a single stratified train/test split.
+- Minority-class performance is unreliable.
+- These models classify reaction classes; they do not predict
+  reaction products, yields, or optimal reaction conditions.
+- Further validation and larger datasets are required.

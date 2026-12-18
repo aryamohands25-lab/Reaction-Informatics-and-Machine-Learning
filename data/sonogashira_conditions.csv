@@ -1,0 +1,13 @@
+catalyst,base,solvent,temperature_C,yield_percent
+Pd(PPh3)4,Et3N,DMF,80,45
+Pd(PPh3)4,Et3N,THF,65,35
+PdCl2(PPh3)2,Et3N,DMF,80,55
+PdCl2(PPh3)2,Et3N,THF,65,48
+PdCl2(PPh3)2,DIPEA,DMF,80,50
+Pd(OAc)2,Et3N,DMF,90,60
+Pd(OAc)2,DIPEA,THF,70,42
+Pd(PPh3)4,DIPEA,toluene,100,38
+PdCl2(PPh3)2,Et3N,toluene,90,52
+Pd(OAc)2,Et3N,THF,70,46
+Pd(PPh3)4,Et3N,toluene,80,40
+Pd(OAc)2,DIPEA,DMF,90,53
